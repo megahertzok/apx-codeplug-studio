@@ -10,7 +10,7 @@ Independent project. Not made, approved or supported by Motorola Solutions. Work
 
 - **Your export is the baseline.** Every edit is tracked against it, with full undo.
 - **Editor** for every record type in the file. Fields CPS would grey out are greyed out, with the reason.
-- **Radio settings:** radio wide, ergonomics and buttons, display and menus, audio, emergency, secure, data and Wi-Fi, phone and contacts, signaling. Choices and limits come from CPS help. Wording that has not been seen in a real export is marked.
+- **The CPS configuration tree,** in the same order as CPS, so everything is where you expect it. Choices and limits come from CPS help. Wording that has not been seen in a real export is marked.
 - **One scrolling page per section,** like CPS, with buttons that jump to each part.
 - **Hex and decimal together** on system, WACN, NAC, talkgroup, unit and key IDs. Type in either one. In tables, put `0x` in front to enter hex. The file keeps the format CPS uses.
 - **Capacity** shows how full the radio is, how much room is left, and where each limit comes from.
@@ -44,15 +44,23 @@ Descriptions, choices and limits are based on the help file from **CPS version 4
 
 If you have the CPS help folder, choose its `index.html` on the Overview page. It is kept in your browser. This repository contains none of Motorola's help text.
 
-## Direct RadioReference lookup (optional)
+## Moving to another radio
 
-The web service needs a developer key, which RadioReference approves, plus your own premium login. Browsers cannot call it directly, so a helper runs on your computer (Node 18 or newer, no packages):
+**Move to another radio** fits a codeplug to a different model, such as an APX 8000 to an APX NEXT XN. Copying between models in CPS can leave invalid fields behind. This avoids them in two ways.
 
-    node tools/rr-bridge.mjs
+- Give it an XML export of the new radio, with every section ticked. Your values are poured into the fields that radio really has, so a field it lacks is never sent.
+- Values outside the new model's limits are corrected, and each change is listed. The limits come from CPS version 40 help.
 
-It asks for the key and login, keeps them in memory, listens only on 127.0.0.1, and answers only this app. Then press **Connect to the helper** on the RadioReference page. If you host your own copy, set `RR_ORIGIN` to its address.
+You choose what to bring and whether the new radio keeps the old radio's IDs. Encryption keys never move, because CPS hides them. You also get a checklist for before, during and after the import. Without the new radio's export it still works, but only from the known limits.
 
-This part was tested against a stand-in server, not the live service.
+## Getting CSV files from RadioReference
+
+You need a RadioReference account, with Premium if the links do not work for you.
+
+- **Conventional:** open your state or county in the database, go to its Downloads page, and choose "Download CSV File of All Identified Frequencies".
+- **Trunked:** open the system, go to its Downloads page, and choose "Download CSV File of All Talkgroups" or "Download CSV File of All Sites and Frequencies".
+
+If you cannot find the Downloads page, add `/download` to the end of the page address. Do not open and save the files in Excel first.
 
 ## Running it yourself
 

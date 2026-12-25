@@ -3,20 +3,23 @@ import { h, fill, toast, guard, dialog, drag } from './ui.js';
 import { R, own, key, tables, rowsOf, val } from './model.js';
 import { S, go, link, label } from './state.js';
 import { about, tipR } from './tips.js';
+import { TREE, flat } from './tree.js';
 const MENU = { ZONE: 'Zone select', CHAN: 'Channel select', NUIS: 'Nuisance delete', TGRP: 'Talkgroup select', FPP: 'Front panel programming', RCNT: 'Recent calls', SCNL: 'Scan list', MPL: 'PL list', BT: 'Bluetooth', USER: 'User login', PAGE: 'Call alert (page)', LOC: 'Location', KEY: 'Encryption key', INFO: 'Radio information', CLCK: 'Clock', CALL: 'Private or selective call', BATT: 'Battery', WIFI: 'Wi-Fi', PRFL: 'Radio profiles', MYID: 'My radio ID', REKY: 'Rekey request', QCII: 'Quik-Call II', DYID: 'Dynamic ID', SITE: 'Site display and search' };
+const G = n => flat([TREE.find(x => x[0] === n)]);
 export const GROUPS = [
-  ['radio', 'Radio wide', 'Location, Bluetooth, alert tones, radio lock and names for the whole radio.', ['Radio Wide', 'Radio Information']],
-  ['ergo', 'Ergonomics and buttons', 'Buttons, switches, presets, home channel, locks and how long a press has to be.', ['Radio Ergonomics Wide', 'Buttons', 'Switches', 'Keypad', 'Accessory Buttons', 'Smart Key Fob Buttons', 'Action Consolidation']],
-  ['display', 'Display and menus', 'What the screens show, for how long, and which menu items people get.', ['Display', 'Menu Items']],
-  ['audio', 'Audio and profiles', 'Volume, microphones, noise reduction and the profiles channels can force.', ['Radio Profiles', 'Radio Noise Reduction Profile', 'Accessory Noise Reduction Profile', 'Voice Announcement List', 'Voice Announcement Wide']],
-  ['emergency', 'Emergency', 'What the emergency button does on each kind of channel, and fall alerts.', ['Emergency Wide', 'Conventional Emergency Profiles', 'Trunking Emergency Profiles', 'Personnel Accountability']],
-  ['secure', 'Secure', 'Encryption, key slots and loading keys over the air.', ['Secure Wide', 'ASTRO OTAR Profile']],
-  ['data', 'Data and Wi-Fi', 'Text messages, location reports, network addresses and Wi-Fi.', ['Data Wide', 'Data Profiles', 'CA Certificates']],
-  ['phone', 'Phone and contacts', 'Contacts, quick call lists and phone dialing.', ['Unified Call List', 'Call List Wide', 'ASTRO 25 Trunking Hot List', 'ASTRO Conventional Hot List', 'MDC Conventional Hot List', 'Type II Trunking Hot List', 'Phone Wide', 'Phone Hot List']],
-  ['signal', 'Signaling and scan', 'Paging tones, PL lists, repeater IDs, alerts and settings shared by every channel.', ['Tone Signaling List', 'MPL Configuration', 'Repeater ID List', 'ASTRO Talkgroup List', 'Conventional Alias Lists', 'Site Selectable Alert List', 'Conventional Wide', 'Trunking Wide', 'Scan Wide']],
+  ['radio', 'Radio', 'Names, location, Bluetooth, alert tones and radio lock.', ['Radio Information', 'Radio Wide', 'Factory Overrides']],
+  ['ergo', 'Radio Ergonomics Configuration', 'Controls, menus, display, audio profiles, tones, voice announcements and geofence actions.', G('Radio Ergonomics Configuration')],
+  ['secure', 'Secure Configuration', 'Encryption, key slots and loading keys over the air.', G('Secure Configuration')],
+  ['emergency', 'Emergency Configuration', 'What the emergency button does on each kind of channel, and fall alerts.', G('Emergency Configuration')],
+  ['data', 'Data Configuration', 'Text messages, location reports, network addresses and Wi-Fi.', G('Data Configuration')],
+  ['phone', 'Phone Wide', 'Phone dialing for the whole radio.', ['Phone Wide']],
+  ['conv', 'Conventional Configuration', 'Systems, personalities, PL lists, repeater IDs and talkgroup lists.', G('Conventional Configuration')],
+  ['trunk', 'Trunking Configuration', 'Systems, personalities and settings shared by every trunked channel.', G('Trunking Configuration')],
+  ['calls', 'Call List Configuration', 'Contacts and quick call lists.', G('Call List Configuration')],
+  ['scan', 'Scan Configuration', 'Scan lists and scan timing.', G('Scan Configuration')],
 ];
 export function settingsPage(root, id, rec, recordPage) {
-  const g = GROUPS.find(x => x[0] === id); if (!g) return fill(root, h('h1', {}, 'Radio settings'), h('p', { class: 'lead' }, 'Everything beyond personalities, zones and channels. Hover over a name for what it does.'), h('div', { class: 'gl' }, GROUPS.map(([i, t, d, r]) => { const n = S.issues.filter(x => x.sev !== 'info' && r.includes(x.rec)).length; return h('a', { href: link('set', i) }, h('h2', {}, t), h('p', {}, d), n ? h('span', { class: 'bad' }, `${n} to look at`) : ''); }))); const [, t, d, recs] = g; if (!recs.includes(rec)) rec = recs.find(r => S.cp.rec(r)) ?? recs[0];
+  const g = GROUPS.find(x => x[0] === id); if (!g) return fill(root, h('h1', {}, 'Radio settings'), h('p', { class: 'lead' }, 'The same groups as the CPS configuration tree. Hover over a name for what it does.'), h('div', { class: 'gl' }, GROUPS.map(([i, t, d, r]) => { const n = S.issues.filter(x => x.sev !== 'info' && r.includes(x.rec)).length; return h('a', { href: link('set', i) }, h('h2', {}, t), h('p', {}, d), n ? h('span', { class: 'bad' }, `${n} to look at`) : ''); }))); const [, t, d, recs] = g; if (!recs.includes(rec)) rec = recs.find(r => S.cp.rec(r)) ?? recs[0];
   const inner = h('div', { class: 'winner' }); fill(root, h('h1', {}, t), h('p', { class: 'lead' }, d), recs.length > 1 ? h('nav', { class: 'tabs big', 'aria-label': 'Sections' }, recs.map(r => h('a', { href: link('set', id, r), class: (r === rec ? 'on' : '') + (S.cp.rec(r) ? '' : ' gone'), 'data-tip': tipR(r) }, r))) : '', inner); return recordPage(inner, rec); }
 export const missingSection = (root, rec, again) => fill(root, h('h2', {}, `${rec} is not in this file`), h('p', { class: 'lead' }, `${about.record(rec) ?? ''} Your export did not include it, or this codeplug was built here.`), h('div', { class: 'row' }, h('button', { type: 'button', class: 'pri', onclick: guard(() => { S.cp.edit(`Add ${rec}`, () => S.cp.addSection(rec)); toast(`${rec} added with starter values.`); again(); }) }, 'Add it with starter values')), h('p', { class: 'mut' }, 'Starter values come from an APX 8000 and replace the radio\'s own when you import this section. If you can, export the section from the radio in CPS instead.'));
 
