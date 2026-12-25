@@ -11,6 +11,9 @@ Independent project. Not made, approved or supported by Motorola Solutions. Work
 - **Your export is the baseline.** Every edit is tracked against it, with full undo.
 - **Editor** for every record type in the file. Fields CPS would grey out are greyed out, with the reason.
 - **Radio settings:** radio wide, ergonomics and buttons, display and menus, audio, emergency, secure, data and Wi-Fi, phone and contacts, signaling. Choices and limits come from CPS help. Wording that has not been seen in a real export is marked.
+- **One scrolling page per section,** like CPS, with buttons that jump to each part.
+- **Hex and decimal together** on system, WACN, NAC, talkgroup, unit and key IDs. Type in either one. In tables, put `0x` in front to enter hex. The file keeps the format CPS uses.
+- **Capacity** shows how full the radio is, how much room is left, and where each limit comes from.
 - **Find a setting** searches every field in the file by name or by what it does.
 - **Your radios:** if you agree, the browser keeps the codeplugs you open, named from the codeplug alias, with your edits. You can rename or forget them. Nothing is saved until you say yes.
 - **Tables** with fill down, fill up, series, find and replace, drag to fill, and copy and paste with Excel.
@@ -57,7 +60,8 @@ No build step. `python3 -m http.server 8000`, then open http://localhost:8000. T
 
 ## Known limits
 
-- Limits come from CPS help where it states them. A few, such as 625 channels in a zone, are reported by users and marked that way.
+- Channel limits come from Motorola data sheets, and some sheets disagree with each other. If yours is different, read Maximum Channels in CPS and enter it on the radio page. There is also a total memory limit that Motorola does not publish.
+- Other limits come from CPS help where it states them. A few, such as 625 channels in a zone, are reported by users and marked that way.
 - CPS help does not say which fence wins when two overlap, or whether import clears old rows inside a changed zone.
 - NIFOG data is version 2.01. Check the current guide before relying on it.
 

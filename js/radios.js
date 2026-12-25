@@ -33,6 +33,11 @@ export function bandsFor(m, opts) {
 export const inBands = (f, bands) => BANDS.some(b => bands.includes(b.id) && f >= b.lo && f <= b.hi);
 // codeplug feature -> option name in the table
 export const FEATURES = { trunk25: /^ASTRO 25 9600/, astro: /^ASTRO Digital/, geofence: /^Mission Critical Geofence/, gps: /^GPS/, voting: /^Conventional Voting/, wifi: /^Wi-Fi/, tdma: /^TDMA/, tone: /^Tone Signaling/, pa: /^Personnel/, smartconnect: /^SmartConnect$/ };
+// Channels, from Motorola data sheets: [standard, most with an enhancement package (Infinity when the sheet gives no number)].
+// A third entry is a second figure from another Motorola sheet for the same radio.
+const CHANNELS = { 'APX 8000': m => m.tier === 'Model 1.5' ? [1200] : [3000], 'APX NEXT': () => [3000], 'APX 8500': () => [3000], 'APX 7000': () => [2000, null, 3000], 'APX 7000XE': m => m.tier === 'Model 1.5' ? [1200] : [2000], 'APX 7500': () => [1250, null, 2000], 'APX 6500': () => [1000, 3000], 'APX 6000': m => /^Model 1\.5/.test(m.tier) ? [96, Infinity] : [1000, Infinity], 'APX 2500': () => [512, 1000], 'APX 4000': () => [512], 'APX 3000': () => [512, null, 1000], 'APX 1000': () => [512], 'APX 900': () => [512] };
+export function channelCap() { if (profile.maxChannels) return { max: profile.maxChannels, src: 'set', note: '' }; const m = profile.model, c = m && CHANNELS[m.family]?.(m); if (!c) return null; const n = x => x.toLocaleString('en-US'), [std, more, other] = c;
+  return { max: std, more: more ?? other ?? null, src: 'sheet', note: other ? `Motorola's own sheets disagree, giving ${n(std)} or ${n(other)}. Read Maximum Channels in CPS and enter it on the radio page.` : more === Infinity ? `Standard for this ${m.family}. An enhancement package raises it.` : more ? `Standard for the ${m.family}. An enhancement package raises it to ${n(more)}.` : '' }; }
 export const profile = { model: null, flash: null, bands: null, maxChannels: 0 };
 export function feature(id) { // true on, false off or unavailable, null unknown
   if (!profile.model) return null; const o = optionsFor(profile.model, profile.flash).find(x => FEATURES[id].test(x.name));

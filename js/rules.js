@@ -1,7 +1,7 @@
 // Dependency and limit checks. "help" marks a rule from Motorola's CPS online help (with the topic to look up),
 // "seen" one learned from a real import, "reported" a community figure that Motorola's help does not state.
 import { R, REFS, own, val, key, rowsOf, tables, table, isSpecial, PL, DPL, zoneName } from './model.js';
-import { profile, feature, activeBands, inBands, BANDS } from './radios.js';
+import { profile, channelCap, feature, activeBands, inBands, BANDS } from './radios.js';
 import { polyValid } from './geom.js';
 
 export const LIMITS = { geofences: 100, vertices: 100, scanConv: 30, scanPriMon: 50, scanVoting: 10, msTotal: 250, msConv: 10, msPerSys: 50, msSystems: 5, mixedVote: 15, cloneZones: 15, otar: 19, ca: 20, contacts: 2500, control: 250, dataUsers: 100, nat: 16, repZoneCh: 625, repZones: 200, repPers: 255, repScan: 200 };
@@ -38,7 +38,7 @@ export function validate(cp) {
     }
   });
   if (clones > LIMITS.cloneZones) add('error', 'max', `${clones} zones have cloning enabled. The limit is 15.`, { rec: R.Z }, 'help', 'Dynamic Zone Enable');
-  if (profile.maxChannels && total > profile.maxChannels) add('error', 'max', `${total} channels, but you set this radio's Maximum Channels to ${profile.maxChannels}.`, { rec: R.Z }, 'help', 'Maximum Channels');
+  const cc = channelCap(); if (cc && total > cc.max) add(cc.src === 'set' ? 'error' : 'warn', 'max', cc.src === 'set' ? `${total} channels, but you set this radio's Maximum Channels to ${cc.max}.` : `${total} channels. Motorola lists ${cc.max} for the ${profile.model.family}. ${cc.note}`.trim(), { rec: R.Z }, 'help', 'Maximum Channels');
   if (zl.length > LIMITS.repZones) add('warn', 'max', `${zl.length} zones. ${LIMITS.repZones} is the reported limit.`, { rec: R.Z }, 'reported');
   if (cps.size > LIMITS.repPers) add('warn', 'max', `${cps.size} conventional personalities. ${LIMITS.repPers} is the reported limit.`, { rec: R.CP }, 'reported');
 
