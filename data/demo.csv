@@ -1,0 +1,11 @@
+Frequency Output,Frequency Input,FCC Callsign,Agency/Category,County,Description,Alpha Tag,PL Output Tone,PL Input Tone,Mode,Class Station Code,Tag
+155.01000,0.00000,WXYZ000,Sheriff,Example County,Sheriff Dispatch,EX SO Disp,141.3 PL,141.3 PL,FMN,RM,Law Dispatch
+155.13000,158.85000,WXYZ000,Sheriff,Example County,Sheriff Repeater,EX SO Rptr,023 DPL,023 DPL,FMN,RM,Law Dispatch
+154.13000,0.00000,WXYZ000,Fire,Example County,Fire Dispatch,EX Fire Disp,156.7 PL,156.7 PL,FMN,RM,Fire Dispatch
+154.28000,0.00000,WXYZ000,Fire,Example County,Fireground 1,EX Fireground1,156.7 PL,156.7 PL,FMN,RM,Fire-Tac
+453.21250,458.21250,WXYZ000,City Police,Example County,City Police Digital,City PD Disp,293 NAC,293 NAC,P25,RM,Law Dispatch
+453.71250,458.71250,WXYZ000,City Police,Example County,City Police Tactical,City PD Tac,293 NAC,293 NAC,P25,RM,Law Tac
+155.34000,0.00000,WXYZ000,EMS,Sample County,Ambulance to Hospital,SA HEAR,CSQ,CSQ,FMN,RM,Hospital
+155.23500,0.00000,WXYZ000,EMS,Sample County,EMS Dispatch,SA EMS Disp,127.3 PL,127.3 PL,FMN,RM,EMS Dispatch
+151.02500,0.00000,WXYZ000,Road,Sample County,Road Department,SA Roads,103.5 PL,103.5 PL,FMN,RM,Public Works
+146.94000,146.34000,WXYZ000,Amateur,Sample County,Club repeater,SA Ham 146.94,100.0 PL,100.0 PL,FM,RM,Ham

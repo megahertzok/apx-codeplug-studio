@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APX Codeplug Studio</title>
+<meta name="description" content="Edit Motorola APX codeplug XML in your browser: fill down, drag and drop, RadioReference CSV import, NIFOG channels, geofences and checks before you import into CPS.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; connect-src 'self' http://127.0.0.1:8787">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="top"><button id="menu" type="button" aria-label="Menu">Menu</button><a class="brand" href="#home">APX Codeplug Studio</a><div class="lcdbar"><span id="file"></span><span id="rad"></span></div><button id="undo" type="button" disabled>Undo</button><button id="redo" type="button" disabled>Redo</button><button id="open" type="button">Open XML</button><a id="exp" class="btn pri" href="#export" hidden>Export</a></header>
+<div id="wrap"><nav id="nav" aria-label="Sections"></nav><main id="main" tabindex="-1"><p class="lead">Loading.</p></main></div>
+<footer>Independent project. Not made, approved or supported by Motorola Solutions. Your files stay in this browser. <a href="https://github.com/megahertzok/apx-codeplug-studio">Source and instructions</a></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+# APX Codeplug Studio
+
+Edit Motorola APX codeplug XML in your browser: https://megahertzok.github.io/apx-codeplug-studio/
+
+Export your codeplug to XML in CPS, open it here, make changes, and import only what changed. Files are read in the browser and never uploaded. There is no server and no account.
+
+Independent project. Not made, approved or supported by Motorola Solutions. Work on a copy of your codeplug, and only program radios and systems you are authorized to use.
+
+## What it does
+
+- **Your export is the baseline.** Every edit is tracked against it, with full undo.
+- **Editor** for every record type in the file. Fields CPS would grey out are greyed out, with the reason.
+- **Tables** with fill down, fill up, series, find and replace, drag to fill, and copy and paste with Excel.
+- **Zones:** *Fill sequence* continues down a personality's own list. Drag channels to reorder them, onto another zone, or in from a personality. Scan lists, geofences and buttons keep pointing at the right channel.
+- **RadioReference** CSV import for conventional frequencies, talkgroups and trunked sites, any state.
+- **Packs:** NIFOG interoperability channels and NOAA weather radio, fitted to the radio's bands.
+- **Geofence builder:** county borders for every state, drawing, shared border editing, merging, KML and KMZ, and a test drive.
+- **Radio page:** model lookup and FLASHcode reader. Missing options stay visible but greyed. Using one adds it to an upgrade list you can send to Motorola or a dealer. The app does not generate FLASHcodes.
+- **Checks** for broken links, duplicate names, lengths, scan limits, bands, and settings CPS is known to reset.
+- **Guided walkthrough** in 18 steps.
+
+## Getting it into CPS without duplicates
+
+CPS overwrites a record when its name matches and adds one when it does not. A zone's number is part of its name, so moving a zone creates a second copy unless the old one is deleted.
+
+1. Use **Changes only** on the Export page. It holds just the records that differ.
+2. Follow the list on that page. It names any old zones and records to delete.
+3. Load your system keys before importing, or CPS skips protected trunking fields.
+4. Export again from CPS and drop that file on **Compare after import**. It shows anything dropped, changed or doubled.
+
+CPS refuses an XML import while any zone has Clone Enable on.
+
+## Motorola help beside each field
+
+If you have the CPS help folder, choose its `index.html` on the Overview page. It is kept in your browser. This repository contains none of Motorola's help text.
+
+## Direct RadioReference lookup (optional)
+
+The web service needs a developer key, which RadioReference approves, plus your own premium login. Browsers cannot call it directly, so a helper runs on your computer (Node 18 or newer, no packages):
+
+    node tools/rr-bridge.mjs
+
+It asks for the key and login, keeps them in memory, listens only on 127.0.0.1, and answers only this app. Then press **Connect to the helper** on the RadioReference page. If you host your own copy, set `RR_ORIGIN` to its address.
+
+This part was tested against a stand-in server, not the live service.
+
+## Running it yourself
+
+No build step. `python3 -m http.server 8000`, then open http://localhost:8000. Tests: `node --test tests/core.test.mjs`.
+
+## Known limits
+
+- Limits come from CPS help where it states them. A few, such as 625 channels in a zone, are reported by users and marked that way.
+- CPS help does not say which fence wins when two overlap, or whether import clears old rows inside a changed zone.
+- NIFOG data is version 2.01. Check the current guide before relying on it.
+
+Data and code from others is listed in [THIRD_PARTY.md](THIRD_PARTY.md).
