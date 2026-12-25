@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oklahoma public safety radio map</title>
+<meta name="claude:search" content="An interactive map of Oklahoma public safety radio. It plots police, sheriff, fire, EMS and state departments with their licensed repeaters and base stations, colored by signal type: analog, P25, DMR or NXDN. Filter by signal, agency type or county, search by name, callsign or frequency, and tap a site for its power, antenna height, estimated range and licensed area.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="map.css"></head>
+<body>
+<div id="app">
+ <aside id="side">
+  <header><h1>Oklahoma public safety radio map</h1><p id="lede"></p></header>
+  <div class="find"><label class="vh" for="q">Search</label><input id="q" type="search" placeholder="Department, town, callsign or frequency" autocomplete="off"><ul id="hits" hidden></ul></div>
+  <section><h2 id="sigh">Signal type</h2><div id="sig" class="sig"></div></section>
+  <section><h2>Who</h2><div id="who" class="who"></div></section>
+  <section><h2>Show</h2><div id="lay" class="lay"></div>
+   <label class="row" for="cty">County<select id="cty"><option value="-1">All 77 counties</option></select></label>
+   <label class="row" for="base" id="baserow" hidden>Background<select id="base"><option value="topo">Terrain and roads</option><option value="plain">Plain</option></select></label></section>
+  <details id="about"><summary>How to read this, and where it comes from</summary><div id="aboutx"></div></details>
+ </aside>
+ <main><div id="map" aria-label="Map of Oklahoma"></div><div id="count" role="status">Loading the map data</div>
+  <button id="filt" type="button">Filters</button>
+  <article id="info" hidden tabindex="-1"></article></main>
+</div>
+<script src="leaflet.js"></script><script src="map.js"></script>
+</body></html>
