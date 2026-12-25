@@ -1,0 +1,15 @@
+// Turns a field name from the "Depends on" facts into the place it lives.
+import { R, REFS, val, own, key, tables, isSpecial } from './model.js';
+export const norm = f => f.split('\\').pop().replace(/\([^)]*\)|\[[^\]]*\]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
+const full = f => f.replace(/[^A-Za-z0-9]/g, '').toLowerCase(), ALIAS = { overtheairrekeyingoperation: 'otaroperation' };
+export const NOISE = /^(Broadband|Conventional|Trunking|SmartZone|Emergency|Codeplug View|Radio Selection|or|and)$/i; // words the help leans on that are not settings
+const cache = new WeakMap();
+function index(cp) { let m = cache.get(cp); if (m && m.n === cp.top.kids.length) return m; m = { n: cp.top.kids.length, f: new Map(), r: new Map(), s: new Map() }; cache.set(cp, m);
+  for (const rs of cp.top.kids) { const rec = rs.attrs.Name; m.r.set(norm(rec), rec); const n = rs.kids[0]; if (!n) continue; const put = (f, t) => { const k = norm(f), l = m.f.get(k) ?? m.f.set(k, []).get(k); if (!l.some(x => x.rec === rec)) l.push({ rec, field: f, table: t }); }; for (const f of own(n).keys()) { put(f, null); if (f.includes('\\') && !m.f.has(full(f))) m.f.set(full(f), [{ rec, field: f, table: null }]); } for (const sc of n.kids) if (sc.tag === 'Section' && !/^(General|Advanced|Features)$/.test(sc.attrs.Name)) { const q = norm(sc.attrs.Name); (m.s.get(q) ?? m.s.set(q, []).get(q)).push({ rec, field: null, section: sc.attrs.Name, table: null }); } for (const t of tables(n)) for (const f of t.kids[0] ? own(t.kids[0]).keys() : []) put(f, t.attrs.Name); } return m; }
+// The record of another type that this one points at, so links open the system this personality really uses.
+function linked(cp, rec, node, to) { for (const [from, f, t] of REFS) if (from === rec && t === to) { const v = val(node, f); if (!isSpecial(v) && cp.node(to, v)) return v; } return null; }
+export function findSetting(cp, rec, node, name) { // -> [{rec, key, field, table, here}]
+  const k = ALIAS[norm(name)] ?? norm(name), ix = index(cp); if (!k || NOISE.test(name)) return []; for (const f of own(node).keys()) if (norm(f) === k) return [{ rec, key: key(node), field: f, table: null, here: true }]; for (const f of own(node).keys()) if (full(f) === k) return [{ rec, key: key(node), field: f, table: null, here: true }]; for (const t of tables(node)) for (const f of t.kids[0] ? own(t.kids[0]).keys() : []) if (norm(f) === k) return [{ rec, key: key(node), field: f, table: t.attrs.Name, here: true }];
+  for (const sc of node.kids) if (sc.tag === 'Section' && norm(sc.attrs.Name) === k) return [{ rec, key: key(node), field: null, section: sc.attrs.Name, here: true }];
+  const at = x => ({ ...x, key: linked(cp, rec, node, x.rec) ?? key(cp.nodes(x.rec)[0]), here: false }); const recName = ix.r.get(k) ?? ix.r.get(k.replace(/s$/, '')); if (recName) return cp.nodes(recName).length ? [at({ rec: recName, field: null, table: null })] : [];
+  const l = ix.f.get(k) ?? ix.s.get(k) ?? []; const near = l.filter(x => linked(cp, rec, node, x.rec)); return (near.length ? near : l.length <= 3 ? l : l.filter(x => REFS.some(r => r[0] === x.rec && r[2] === rec)).slice(0, 3)).map(at); }
