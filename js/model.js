@@ -52,7 +52,8 @@ export const table = (node, name) => tables(node).find(t => t.attrs.Name === nam
 export const rowsOf = (node, name) => (name ? table(node, name) : tables(node)[0])?.kids ?? [];
 export const zoneName = k => k.slice(k.indexOf('-') + 1);
 
-let templates = null;
+let templates = null, sections = null;
+export const setSections = t => { sections = parseXML(t); };
 export const setTemplates = t => { templates = parseXML(t); };
 const tplNode = rec => { const rs = templates?.root.kids.find(k => k.tag === 'Root')?.kids.find(x => x.attrs.Name === rec); return rs && { rs, node: rs.kids[0] }; };
 
@@ -101,6 +102,7 @@ export class Codeplug {
     rs = { tag: 'Recset', attrs: { ...t.rs.attrs }, kids: [], text: null };
     this.setKids(this.top, [...this.top.kids, rs]); return rs;
   }
+  addSection(name) { const rs = sections?.root.kids.find(k => k.tag === 'Root')?.kids.find(x => x.attrs.Name === name) ?? templates?.root.kids.find(k => k.tag === 'Root')?.kids.find(x => x.attrs.Name === name); if (!rs) throw new Error(`There is no starter for ${name}.`); if (this.rec(name)) return; this.setKids(this.top, [...this.top.kids, clone(rs)]); }
   nameField(rec, node) {
     if (NAME_FIELDS[rec]) return NAME_FIELDS[rec];
     for (const [n, f] of own(node)) if (/Name|Alias/.test(n) && f.text === key(node)) return n;

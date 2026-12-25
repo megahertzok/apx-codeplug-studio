@@ -1,6 +1,7 @@
 // Which settings lean on a FLASHcode option. Fields the radio is not licensed for stay visible and greyed; using one
 // puts the missing option on an upgrade list. The list is a shopping list: this app never makes a FLASHcode.
 import { R, own, key, tables, isSpecial } from './model.js';
+import { store } from './store.js';
 import { profile, optionsFor } from './radios.js';
 const is = (...v) => x => v.includes(x), on = v => !isSpecial(v) && !/^(False|Disabled|None|Off|0|Clear|Never)$/.test(v);
 // [id, option name in the table, record or null for any, field pattern or null for the whole record, value test]
@@ -24,7 +25,7 @@ export function inUse(cp, changed) { // options this codeplug uses that the radi
   if (!profile.model || !profile.flash) return []; const out = new Map(), live = NEED.map(n => [n, missing(n[1])]).filter(x => x[1]); if (!live.length) return [];
   for (const rs of cp.top.kids) { const L = live.filter(([n]) => !n[2] || n[2] === rs.attrs.Name); if (!L.length) continue; for (const n of rs.kids) for (const c of [n, ...tables(n).flatMap(t => t.kids)]) for (const [f, e] of own(c)) for (const [[id, , , re, t], m] of L) if (re.test(f) && t(e.text ?? '')) { const o = out.get(m.name) ?? out.set(m.name, { ...m, id, n: 0, fresh: 0, first: { rec: rs.attrs.Name, node: n, field: f } }).get(m.name); o.n++; if (changed.has(n)) o.fresh++; } }
   return [...out.values()]; }
-export const wish = { parts: new Set(), load() { try { this.parts = new Set(JSON.parse(localStorage.getItem('apx.wish') ?? '[]')); } catch { /* private window */ } }, save() { try { localStorage.setItem('apx.wish', JSON.stringify([...this.parts])); } catch { /* private window */ } },
+export const wish = { parts: new Set(), load() { this.parts = new Set(store.get('wish', [])); }, save() { store.set('wish', [...this.parts]); },
   add(o) { if (!o?.part) return false; this.parts.add(o.part); this.save(); return true; },
   prereqs(o) { const all = optionsFor(profile.model, profile.flash); return (o.requires ?? []).map(q => all.find(a => a.part === q)).filter(x => x && !x.on && !this.parts.has(x.part)); },
   remove(p) { this.parts.delete(p); this.save(); }, list() { return profile.model ? optionsFor(profile.model, profile.flash).filter(o => this.parts.has(o.part) && !o.on) : []; } };

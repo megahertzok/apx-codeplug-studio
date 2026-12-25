@@ -1,8 +1,9 @@
 # Data and code from others
 
 - **Radio models, FLASHcode option table and decoding method:** FLASHlab by K4YT3X, https://github.com/k4yt3x/flashlab. License below.
+- **Setting descriptions, choices and limits:** based on the help file from CPS version 40, by Motorola Solutions. Its text is not included.
 - **Leaflet:** `vendor/leaflet/LICENSE`.
-- **B612 fonts:** SIL Open Font License, `vendor/fonts/LICENSE`.
+- **Roboto and Roboto Mono fonts:** SIL Open Font License, `vendor/fonts/LICENSE`.
 - **County borders:** US Census Bureau cartographic boundaries, public domain.
 - **Interoperability channels:** National Interoperability Field Operations Guide 2.01, CISA.
 - **Map tiles:** OpenStreetMap contributors, https://www.openstreetmap.org/copyright.

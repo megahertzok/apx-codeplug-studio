@@ -5,7 +5,8 @@ export const S = { cp: null, facts: {}, help: null, issues: [], page: null, nifo
 export const go = p => { if (location.hash === '#' + p) dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = p; };
 export const link = (...a) => '#' + a.map(encodeURIComponent).join('/');
 export const nz = f => f.split('\\').pop().replace(/\([^)]*\)|\[[^\]]*\]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
-export const fact = f => S.facts[nz(f)] ?? null;
+const fc = new Map(); // a section's own facts win over the general ones
+export const fact = (f, rec) => { const k = `${rec ?? ''}/${nz(f)}`; let v = fc.get(k); if (v === undefined) { const a = S.facts[nz(f)], b = rec && S.facts[k]; v = a || b ? { ...a, ...b } : null; fc.set(k, v); } return v; };
 export const label = f => { const p = f.split('\\'); return p.length > 1 ? `${p.at(-1).trim()} (${p.slice(0, -1).join(', ')})` : f.trim(); };
 export const optName = o => o.part ? `${o.name} (${o.part})` : o.name;
 // After an edit that leans on an option this radio lacks: say so, offer the upgrade list, or back out.

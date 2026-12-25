@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<import_export_doc>
+  <Version>2</Version>
+  <Language>en</Language>
+  <Root ExportedAllFeatures="False" ConverterGenerated="False">
+    <Recset Name="Accessory Buttons" Id="2036">
+      <Node Name="Accessory Buttons" ReferenceKey="Accessory Buttons">
+        <Section Name="General" id="10079" Embedded="True">
+          <EmbeddedRecset Name="Accessory Buttons Table" Id="0">
+            <EmbeddedNode Name="Accessory Buttons Table" ReferenceKey="Accessory 1">
+              <EmbeddedSection Name="Accessory Buttons Table" id="10080">
+                <Field Name="Conventional Feature">Emergency</Field>
+                <Field Name="Trunking Feature">Emergency</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Accessory Buttons Table" ReferenceKey="Accessory 2">
+              <EmbeddedSection Name="Accessory Buttons Table" id="10080">
+                <Field Name="Conventional Feature">Monitor</Field>
+                <Field Name="Trunking Feature">Unprogrammed</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Accessory Buttons Table" ReferenceKey="Accessory 3">
+              <EmbeddedSection Name="Accessory Buttons Table" id="10080">
+                <Field Name="Conventional Feature">Monitor</Field>
+                <Field Name="Trunking Feature">Light/Flip</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Accessory Buttons Table" ReferenceKey="Accessory 4">
+              <EmbeddedSection Name="Accessory Buttons Table" id="10080">
+                <Field Name="Conventional Feature">Channel Announcement</Field>
+                <Field Name="Trunking Feature">Site Displ/Srch</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Accessory Buttons Table" ReferenceKey="Accessory 5">
+              <EmbeddedSection Name="Accessory Buttons Table" id="10080">
+                <Field Name="Conventional Feature">Unprogrammed</Field>
+                <Field Name="Trunking Feature">Unprogrammed</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Accessory Noise Reduction Profile" Id="2087">
+      <Node Name="Accessory Noise Reduction Profile" ReferenceKey="Acc NR 1">
+        <Section Name="General" id="10203">
+          <Field Name="DWF\MIN GAIN">8231</Field>
+          <Field Name="DWF\EXPANSION DEGREE">0</Field>
+          <Field Name="DINC ABF SS">819</Field>
+          <Field Name="E Wind\DINC EWIND NBANDS">3</Field>
+          <Field Name="HOTBEAM DET THRESH DBQ8">768</Field>
+          <Field Name="Status\VAD DET THRESH DBQ8">1536</Field>
+          <Field Name="Status\VAD DET COUNT">9</Field>
+          <Field Name="Bad Mic\INACTIVE THRESH DBQ8">6144</Field>
+          <Field Name="Bad Mic\SDIFF THRESH DBQ8">12800</Field>
+          <Field Name="Bad Mic\NDIFF THRESH DBQ8">2304</Field>
+          <Field Name="Bad Mic\R THRESH DBQ8">62976</Field>
+          <Field Name="E Wind\MAXS VECTOR">13552A625CEB7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF</Field>
+          <Field Name="Accessory Noise Reduction Profile Name">Acc NR 1</Field>
+          <Field Name="DINC OUTPUT EQ VECTOR">7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF</Field>
+          <Field Name="DINC EP VECTOR">0200120000640000050000020000000000000000000000000000000000000000</Field>
+          <Field Name="Adaptive Noise Suppression\ACCESSORY AUTO NOISE BOUNDS DBQ8">BA00EC00</Field>
+          <Field Name="Adaptive Noise Suppression\ACCESSORY AUTO MIN GAIN VECTOR">287A040C</Field>
+          <Field Name="Adaptive Noise Suppression\ACCESSORY AUTO RELAXATION BOUNDS">000A</Field>
+          <Field Name="Adaptive Noise Suppression\ACCESSORY PASS FILTER START">1750</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="ASTRO 25 Trunking Hot List" Id="2208">
+      <Node Name="ASTRO 25 Trunking Hot List" ReferenceKey="List 1">
+        <Section Name="ASTRO 25 Trunking Hot List" id="10415" Embedded="True">
+          <EmbeddedRecset Name="ASTRO 25 Trunking Hot List" Id="2209">
+            <EmbeddedNode Name="ASTRO 25 Trunking Hot List" ReferenceKey="ASTRO 25 Trunking Hot List">
+              <EmbeddedSection Name="ASTRO 25 Trunking Hot List" id="10416">
+                <Field Name="Contact">&lt;Unassigned&gt;</Field>
+                <Field Name="Call ID">&lt;Unassigned&gt;</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="Hot List Alias">List 1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="ASTRO Conventional Hot List" Id="2210">
+      <Node Name="ASTRO Conventional Hot List" ReferenceKey="List 1">
+        <Section Name="ASTRO Conventional Hot List" id="10417" Embedded="True">
+          <EmbeddedRecset Name="ASTRO Conventional Hot List" Id="2211">
+            <EmbeddedNode Name="ASTRO Conventional Hot List" ReferenceKey="ASTRO Conventional Hot List">
+              <EmbeddedSection Name="ASTRO Conventional Hot List" id="10418">
+                <Field Name="Contact">&lt;Unassigned&gt;</Field>
+                <Field Name="Call ID">&lt;Unassigned&gt;</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="Hot List Alias">List 1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="ASTRO OTAR Profile" Id="2055">
+      <Node Name="ASTRO OTAR Profile" ReferenceKey="Profile 1">
+        <Section Name="ASTRO OTAR Information" id="10124">
+          <Field Name="Response Kind">Unconfirmed</Field>
+          <Field Name="ASTRO OTAR Profile">Profile 1</Field>
+          <Field Name="Number of Attempts">5</Field>
+          <Field Name="OTAR Inactivity Timer (hrs)">72</Field>
+          <Field Name="OTAR Rx Security Level">Basic</Field>
+          <Field Name="OTAR Tx Security Level">Basic</Field>
+          <Field Name="Erase Previous Keyset on OTAR Changeover">False</Field>
+          <Field Name="Rekey Request Status Alert Tone">True</Field>
+          <Field Name="User Selectable Rekey Request">False</Field>
+          <Field Name="Time Between Attempts (sec)">15</Field>
+          <Field Name="Individual ASTRO OTAR Radio ID">1</Field>
+        </Section>
+        <Section Name="Data Transport" id="10125">
+          <Field Name="KMF UDP Port">64414</Field>
+          <Field Name="Subscriber OTAR Port">64414</Field>
+          <Field Name="KMF IP Address">0.0.0.0</Field>
+        </Section>
+        <Section Name="Secure Encryption Key References List" id="10126" Embedded="True">
+          <EmbeddedRecset Name="Secure Hardware Encryption Key References List" Id="0">
+            <EmbeddedNode Name="Secure Hardware Encryption Key References List" ReferenceKey="Secure Hardware Encryption Key References List">
+              <EmbeddedSection Name="Secure Hardware Encryption Key References List" id="10127">
+                <Field Name="Encryption Key Reference">Key 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Buttons" Id="2042">
+      <Node Name="Buttons" ReferenceKey="Buttons">
+        <Section Name="General" id="10091" Embedded="True">
+          <EmbeddedRecset Name="Portable Button" Id="0">
+            <EmbeddedNode Name="Portable Button" ReferenceKey="PortButton 1">
+              <EmbeddedSection Name="Portable Button" id="10092">
+                <Field Name="Conventional Feature">Emergency</Field>
+                <Field Name="Trunking Feature">Emergency</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Portable Button" ReferenceKey="PortButton 2">
+              <EmbeddedSection Name="Portable Button" id="10092">
+                <Field Name="Conventional Feature">Monitor</Field>
+                <Field Name="Trunking Feature">Private Call</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Portable Button" ReferenceKey="PortButton 3">
+              <EmbeddedSection Name="Portable Button" id="10092">
+                <Field Name="Conventional Feature">Scan</Field>
+                <Field Name="Trunking Feature">Scan</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Portable Button" ReferenceKey="PortButton 4">
+              <EmbeddedSection Name="Portable Button" id="10092">
+                <Field Name="Conventional Feature">Nuisance Delete</Field>
+                <Field Name="Trunking Feature">Nuisance Delete</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Data" id="10089" Embedded="True">
+          <EmbeddedRecset Name="Data  Button" Id="0">
+            <EmbeddedNode Name="Data  Button" ReferenceKey="DataButton 1">
+              <EmbeddedSection Name="Data  Button" id="10090">
+                <Field Name="Trunking Feature">TMS</Field>
+                <Field Name="Conventional Feature">TMS</Field>
+                <Field Name="Short Keypress Duration">Radio Wide</Field>
+                <Field Name="Long Keypress Duration">Radio Wide</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="CA Certificates" Id="4228">
+      <Node Name="CA Certificates" ReferenceKey="Certificate 1">
+        <Section Name="General" id="10885">
+          <Field Name="Certificate Name">Certificate 1</Field>
+          <Field Name="System Certificate Data" />
+          <Field Name="Certificate Filename">cert.crt</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Call List Wide" Id="2222">
+      <Node Name="Call List Wide" ReferenceKey="Call List Wide">
+        <Section Name="General" id="10429">
+          <Field Name="UCL Editable">True</Field>
+          <Field Name="Hot List Editable">True</Field>
+          <Field Name="Phone Number Editable">1</Field>
+          <Field Name="Radio ID Editable">True</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Conventional Alias Lists" Id="2007">
+      <Node Name="Conventional Alias Lists" ReferenceKey="Conventional Alias Lists">
+        <Section Name="Message Alias List" id="10012" Embedded="True">
+          <EmbeddedRecset Name="Message Alias Table" Id="0">
+            <EmbeddedNode Name="Message Alias Table" ReferenceKey="MESSAGE 1">
+              <EmbeddedSection Name="Message Alias Table" id="10013">
+                <Field Name="Message Alias Number">1</Field>
+                <Field Name="Message Alias Text">MESSAGE 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Status Alias List" id="10014" Embedded="True">
+          <EmbeddedRecset Name="Status Alias Table" Id="0">
+            <EmbeddedNode Name="Status Alias Table" ReferenceKey="STATUS 1">
+              <EmbeddedSection Name="Status Alias Table" id="10015">
+                <Field Name="Status Alias Number">1</Field>
+                <Field Name="Status Alias Text">STATUS 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Conventional Emergency Profiles" Id="2075">
+      <Node Name="Conventional Emergency Profiles" ReferenceKey="Standard">
+        <Section Name="General" id="10184">
+          <Field Name="Emergency Type">Alarm Only</Field>
+          <Field Name="Console Ack Required (DVRS)">False</Field>
+          <Field Name="Auto Transmit\Emergency Auto Transmit Mode">Disabled</Field>
+          <Field Name="Acknowledge Alert Tone">True</Field>
+          <Field Name="Emergency Exit on Channel Change">False</Field>
+          <Field Name="Tx Multiplier\Tx Multiplier Enable">False</Field>
+          <Field Name="Impolite Retries">15</Field>
+          <Field Name="Polite Retries">5</Field>
+          <Field Name="Auto Transmit\Silent Audio Tx Period (sec)">1</Field>
+          <Field Name="Tx Multiplier\Factor">1</Field>
+          <Field Name="Emergency Profile Name">Standard</Field>
+          <Field Name="Auto Transmit\Hot Mic Tx Period (sec)">10</Field>
+          <Field Name="Fall Alert Enable">False</Field>
+          <Field Name="Emergency Find Me\Transmit Enable">False</Field>
+          <Field Name="Emergency Find Me\Receive Enable">False</Field>
+          <Field Name="Remote Activation of Emergency">Disable</Field>
+          <Field Name="Emergency Alarm Rx Indicator Type">No Indication</Field>
+          <Field Name="Silent Alarm">False</Field>
+          <Field Name="Disable Emergency Call Indications">False</Field>
+          <Field Name="Unmute Option">False</Field>
+          <Field Name="Emergency Activation Display Control">Follow Silent Emergency Config</Field>
+          <Field Name="Emergency Rx Display Control">All Displays</Field>
+          <Field Name="Emergency UI Rx Override">False</Field>
+        </Section>
+        <Section Name="MDC" id="10185">
+          <Field Name="Emergency Remote Monitor\Emer Remote Monitor Enable">False</Field>
+          <Field Name="Emergency PTT-ID Sidetone">True</Field>
+          <Field Name="Emergency Remote Monitor\Rx Base Time (sec)">10</Field>
+          <Field Name="Emergency Remote Monitor\Tx Base Time (sec)">10</Field>
+        </Section>
+        <Section Name="Emergency Tone List" id="10771" Embedded="True">
+          <EmbeddedRecset Name="Emergency Tone Table" Id="0">
+            <EmbeddedNode Name="Emergency Tone Table" ReferenceKey="Emergency Tone Table">
+              <EmbeddedSection Name="Emergency Tone Table" id="10774">
+                <Field Name="Trigger">Fall-Alert</Field>
+                <Field Name="Tone">Legacy Emergency Tone</Field>
+                <Field Name="Tone Minimum Volume">255</Field>
+                <Field Name="Tone Period (sec)">Once</Field>
+                <Field Name="Audio Routing">Normal Audio Routing</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Emergency Compatibility Options" id="10846">
+          <Field Name="Emergency Exit Control">Subscriber Only</Field>
+          <Field Name="Emergency Hot Mic Restart">False</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Conventional Wide" Id="2024">
+      <Node Name="Conventional Wide" ReferenceKey="Conventional Wide">
+        <Section Name="General" id="10052">
+          <Field Name="Latch Enable Tone">True</Field>
+          <Field Name="Monitor Type">Open squelch</Field>
+          <Field Name="Latch Enable Time (sec)">1</Field>
+          <Field Name="MPL Recall Mode">Per Channel</Field>
+          <Field Name="Permanent MPL Alias Display">100.0</Field>
+          <Field Name="Direct Frequency Enable">False</Field>
+        </Section>
+        <Section Name="Features" id="10057">
+          <Field Name="Soft ID Feature Enable">False</Field>
+          <Field Name="Smart PTT\Smart PTT Quick Key Timer (ms)">500</Field>
+          <Field Name="Smart PTT\Smart PTT Retry Timer (ms)">275</Field>
+          <Field Name="Status Number of Attempts">5</Field>
+          <Field Name="Radio Inhibit Revert Enable">False</Field>
+          <Field Name="Radio Inhibit Revert Zone">&lt;None&gt;</Field>
+          <Field Name="Radio Inhibit Revert Channel">&lt;None&gt;</Field>
+        </Section>
+        <Section Name="ASTRO Data" id="10058">
+          <Field Name="ARP Cache Depth">10</Field>
+          <Field Name="Tx Limited Patience (sec)">Infinite</Field>
+          <Field Name="Frame Sync Seek Period (ms)">750</Field>
+          <Field Name="Tx Long Random Range (ms)">2000</Field>
+          <Field Name="Tx Resp Random Range (ms)">1000</Field>
+          <Field Name="Tx Short Random Range (ms)">50</Field>
+          <Field Name="CAI Data\Max Packet Size (bytes)">512</Field>
+          <Field Name="CAI Data\Max Tx Attempts">4</Field>
+          <Field Name="CAI Data\Min Response Timer (ms)">700</Field>
+          <Field Name="CAI Data\Response Timer (ms)">3300</Field>
+          <Field Name="ARP Cache Time (hrs)">Infinite</Field>
+          <Field Name="Conventional Customer ID (hex)">1</Field>
+        </Section>
+        <Section Name="ASTRO Group ID" id="10053" Embedded="True">
+          <EmbeddedRecset Name="ASTRO Group ID List" Id="0">
+            <EmbeddedNode Name="ASTRO Group ID List" ReferenceKey="ASTRO Group ID List">
+              <EmbeddedSection Name="ASTRO Group ID List" id="10054">
+                <Field Name="Group ID">10000000</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="ASTRO OTAC" id="10055" Embedded="True">
+          <EmbeddedRecset Name="OTAC" Id="0">
+            <EmbeddedNode Name="OTAC" ReferenceKey="Position 1">
+              <EmbeddedSection Name="OTAC" id="10056">
+                <Field Name="Zone">&lt;Unpr&gt;</Field>
+                <Field Name="Channel">&lt;Unpr&gt;</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="OTACR Feature">False</Field>
+          <Field Name="OTACS Feature">False</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Data Profiles" Id="2054">
+      <Node Name="Data Profiles" ReferenceKey="Data 1">
+        <Section Name="General" id="10121">
+          <Field Name="Packet Data Mode">Direct</Field>
+          <Field Name="NAT Enable">False</Field>
+          <Field Name="Auto Generate IP Address">0.0.0.0</Field>
+          <Field Name="Data Profile Type">Conventional</Field>
+          <Field Name="Serial Link 1 Addresses\Peer IP Address">0.0.0.0</Field>
+          <Field Name="Serial Link 1 Addresses\Peer IP Address Assignment Type">0.0.0.0</Field>
+          <Field Name="Data Profile Name">Data 1</Field>
+          <Field Name="Bluetooth Dial-up Networking Addresses\Peer IP Address Assignment Type">0.0.0.0</Field>
+          <Field Name="Queue Dwell Timer (sec)">60</Field>
+          <Field Name="Rx Voice Interrupts Data">True</Field>
+          <Field Name="Limited Broadcast">False</Field>
+          <Field Name="Data Scan Preamble Length">20</Field>
+          <Field Name="Bluetooth Dial-up Networking Addresses\Peer IP Address">0.0.0.0</Field>
+          <Field Name="Subscriber Air-Interface IP Address">0.0.0.0</Field>
+          <Field Name="Serial Link 1 Addresses\Subscriber IP Address">0.0.0.0</Field>
+          <Field Name="Registration\Packet Data Registration Version">SNDCPv3</Field>
+          <Field Name="IP Header Compression Enable">False</Field>
+          <Field Name="Registration\Random Holdoff Time">True</Field>
+          <Field Name="Registration\Context Activation Holdoff Time (min)">5</Field>
+          <Field Name="Auto Generate Target IP Address">0.0.0.0</Field>
+          <Field Name="Registration\Intersystem Data">False</Field>
+          <Field Name="Bluetooth Dial-up Networking Addresses\Subscriber IP Address">0.0.0.0</Field>
+          <Field Name="Priority Scan Rx Voice Interrupts Data">False</Field>
+        </Section>
+        <Section Name="Features" id="10122">
+          <Field Name="Protocol Assembler / Disassembler\PAD Mode">Disabled</Field>
+          <Field Name="ARS\ARS Mode">Non-Server</Field>
+          <Field Name="Retry Timers\Number of Attempts">5</Field>
+          <Field Name="Retry Timers\Short Timer (sec)">15</Field>
+          <Field Name="Terminal Data">True</Field>
+          <Field Name="ARS\Automatic Registration Server Address">0.0.0.0</Field>
+          <Field Name="POP25 Retransmission Timer (sec)">10</Field>
+          <Field Name="Protocol Assembler / Disassembler\Receive Idle TimeOut (ms)">1000</Field>
+          <Field Name="Protocol Assembler / Disassembler\Transmission Inhibit Value">1000</Field>
+          <Field Name="Protocol Assembler / Disassembler\Maximum Buffer Threshold">100</Field>
+          <Field Name="Retry Timers\Long Timer (min)">30</Field>
+          <Field Name="Protocol Assembler / Disassembler\Start Sequence" />
+          <Field Name="Protocol Assembler / Disassembler\Stop Sequence" />
+          <Field Name="Protocol Assembler / Disassembler\Escape Sequence" />
+          <Field Name="Protocol Assembler / Disassembler\Destination Address">0.0.0.0</Field>
+          <Field Name="Protocol Assembler / Disassembler\Destination Port">0</Field>
+          <Field Name="Context Activation Holdoff Mode">Holdoff Upon Failure</Field>
+          <Field Name="DLR\Direct Location Registration">False</Field>
+          <Field Name="DLR\Location Server IP Address">0.0.0.0</Field>
+        </Section>
+        <Section Name="Trunking Group ID" id="10505" Embedded="True">
+          <EmbeddedRecset Name="Trunking Group ID List" Id="0">
+            <EmbeddedNode Name="Trunking Group ID List" ReferenceKey="Trunking Group ID List">
+              <EmbeddedSection Name="Trunking Group ID List" id="10507">
+                <Field Name="ASTRO 25 Data Group ID">10000000</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Broadband" id="10773">
+          <Field Name="SmartConnect Gateway Hostname" />
+          <Field Name="SmartConnect Gateway TLS Port Number">49665</Field>
+        </Section>
+        <Section Name="Network Layer Security" id="10600">
+          <Field Name="Packet Data APCO 25\Secure/Clear Strapping">Clear</Field>
+          <Field Name="Packet Data APCO 25\ASTRO OTAR Profile Index">&lt;Disabled&gt;</Field>
+          <Field Name="Packet Data APCO 25\Encrypted Gateway Address">0.0.0.0</Field>
+          <Field Name="Packet Data APCO 25\Allow Rx Clear Packet Data">False</Field>
+          <Field Name="Packet Data APCO 25\Key Selection">Key 1</Field>
+        </Section>
+        <Section Name="Bypass List" id="10601" Embedded="True">
+          <EmbeddedRecset Name="Bypass List" Id="0" />
+        </Section>
+        <Section Name="Enhanced Data" id="10770">
+          <Field Name="Send Data During Emergency Hangtime">False</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Data Wide" Id="2028">
+      <Node Name="Data Wide" ReferenceKey="Data Wide">
+        <Section Name="General" id="10066">
+          <Field Name="Context Deactivation Alert Tone">True</Field>
+          <Field Name="ICMP Echo">True</Field>
+          <Field Name="Serial Link 1 Addresses\Subscriber IP Address">0.0.0.0</Field>
+          <Field Name="SNMP Traps">False</Field>
+          <Field Name="Serial Link 1 Addresses\Peer IP Address">0.0.0.0</Field>
+          <Field Name="Serial Link 1 Addresses\Peer IP Address Assignment Type">0.0.0.0</Field>
+          <Field Name="Bluetooth Dial-up Networking Addresses\Peer IP Address Assignment Type">0.0.0.0</Field>
+          <Field Name="Bluetooth Dial-up Networking Addresses\Subscriber IP Address">0.0.0.0</Field>
+          <Field Name="Bluetooth Dial-up Networking Addresses\Peer IP Address">0.0.0.0</Field>
+          <Field Name="Delete Messages On Session End">False</Field>
+          <Field Name="Direct TMS Content Display">True</Field>
+          <Field Name="External Text Messaging Broadcast">True</Field>
+          <Field Name="Sensor Measurement Reporting">False</Field>
+          <Field Name="Acknowledged Gun Holster State Reporting Enable">False</Field>
+          <Field Name="Acknowledged Stun Gun State Reporting Enable">False</Field>
+          <Field Name="Acknowledged Weapon Fired Event Reporting Enable">False</Field>
+          <Field Name="TMS Escalating Alert Tone">False</Field>
+        </Section>
+        <Section Name="POP25 / Wireless Programming" id="10065">
+          <Field Name="Indications">Alert &amp; Display</Field>
+          <Field Name="Reject Enable">False</Field>
+        </Section>
+        <Section Name="Wi-Fi" id="10793" Embedded="True">
+          <EmbeddedRecset Name="Configured Networks List" Id="0">
+            <EmbeddedNode Name="Configured Networks List" ReferenceKey="Configured Networks List">
+              <EmbeddedSection Name="Configured Networks List" id="10794">
+                <Field Name="Network Priority">1</Field>
+                <Field Name="Network SSID">Network 1</Field>
+                <Field Name="Security Type">WPA/WPA2</Field>
+                <Field Name="Hidden Network">False</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="Wi-Fi Enable">True</Field>
+        </Section>
+        <Section Name="NAT List" id="10067" Embedded="True">
+          <EmbeddedRecset Name="NAT List" Id="0" />
+        </Section>
+        <Section Name="Data User List" id="10069" Embedded="True">
+          <EmbeddedRecset Name="Data User List" Id="0">
+            <EmbeddedNode Name="Data User List" ReferenceKey="Data User List">
+              <EmbeddedSection Name="Data User List" id="10070">
+                <Field Name="Data User Name">User 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Quick Text Message List" id="10071" Embedded="True">
+          <EmbeddedRecset Name="Quick Text Message List" Id="0">
+            <EmbeddedNode Name="Quick Text Message List" ReferenceKey="Quick Text Message List">
+              <EmbeddedSection Name="Quick Text Message List" id="10072">
+                <Field Name="Quick Text Message">MESSAGE 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Data Protocol Configuration" id="10503">
+          <Field Name="Max # of Non-TCP IP Header Compression Contexts">8</Field>
+          <Field Name="Max # of Compressed Headers Between Full Headers">16</Field>
+          <Field Name="Max Header Size Allowed for Compression (bytes)">60</Field>
+          <Field Name="Max Time Between Full Headers (sec)">600</Field>
+          <Field Name="Max Setup Time for Controlled Channel Access (msec)">1200</Field>
+          <Field Name="Time Source Variation (microslots)">134</Field>
+        </Section>
+        <Section Name="Port Configuration" id="10632">
+          <Field Name="Authentication UDP Port">49165</Field>
+          <Field Name="Wireless Programming TCP Port">52010</Field>
+          <Field Name="P25 Location Reporting UDP Port">49198</Field>
+          <Field Name="Sensor Measurement Reporting UDP Port">49625</Field>
+          <Field Name="KVL Keyloading UDP Port">49644</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Emergency Wide" Id="2032">
+      <Node Name="Emergency Wide" ReferenceKey="Emergency Wide">
+        <Section Name="General" id="10074">
+          <Field Name="Emergency Call Receive">True</Field>
+          <Field Name="Silent Alarm">False</Field>
+          <Field Name="Channel Delay (sec)">0</Field>
+          <Field Name="Emergency Alarm Rx Indicator Type">Alert &amp; Display</Field>
+          <Field Name="Keep Alive">False</Field>
+          <Field Name="Disable Emergency Call Indications">False</Field>
+          <Field Name="Unmute Option">False</Field>
+          <Field Name="Distinguish Emergency Type">True</Field>
+          <Field Name="Emergency Configuration Per Profile Enable">False</Field>
+          <Field Name="Remote Emergency Activation Alerts">Follow Silent Emergency Configuration</Field>
+        </Section>
+        <Section Name="Fall Alert" id="10639">
+          <Field Name="Fall Alert Trigger">Horizontal and Motionless</Field>
+          <Field Name="Pre-Alert Timer (sec)">10</Field>
+          <Field Name="Post-Alert Timer (sec)">30</Field>
+          <Field Name="Pre-Alert Tone">Continuous Warning Tone</Field>
+          <Field Name="Fall-Alert Configurability Level">Per Emergency Profile</Field>
+        </Section>
+        <Section Name="Customizable Emergency Tones" id="10778">
+          <Field Name="Customizable Tones Per Emergency Profile\Fall-Alert Emergency Tone Trigger">True</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Keypad" Id="4109">
+      <Node Name="Keypad" ReferenceKey="Keypad">
+        <Section Name="General" id="10710" Embedded="True">
+          <EmbeddedRecset Name="Keypad Button" Id="0">
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS11</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS01</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS02</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS03</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS04</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS05</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS06</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS07</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS08</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS09</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS10</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Keypad Button" ReferenceKey="Keypad Button">
+              <EmbeddedSection Name="Keypad Button" id="10709">
+                <Field Name="Feature">MS12</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="MDC Conventional Hot List" Id="2212">
+      <Node Name="MDC Conventional Hot List" ReferenceKey="List 1">
+        <Section Name="MDC Conventional Hot List" id="10419" Embedded="True">
+          <EmbeddedRecset Name="MDC Conventional Hot List" Id="2213">
+            <EmbeddedNode Name="MDC Conventional Hot List" ReferenceKey="MDC Conventional Hot List">
+              <EmbeddedSection Name="MDC Conventional Hot List" id="10420">
+                <Field Name="Contact">&lt;Unassigned&gt;</Field>
+                <Field Name="Call ID">&lt;Unassigned&gt;</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="Hot List Alias">List 1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Menu Items" Id="2088">
+      <Node Name="Menu Items" ReferenceKey="Menu Items">
+        <Section Name="General" id="10024">
+          <Field Name="Trunking Selected Menu Items">
+            <Item>ZONE</Item>
+            <Item>CALL</Item>
+            <Item>PAGE</Item>
+            <Item>QCII</Item>
+            <Item>SITE</Item>
+            <Item>BT</Item>
+            <Item>INFO</Item>
+            <Item>LOC</Item>
+            <Item>RCNT</Item>
+            <Item>WIFI</Item>
+          </Field>
+          <Field Name="Conventional Selected Menu Items">
+            <Item>ZONE</Item>
+            <Item>CHAN</Item>
+            <Item>NUIS</Item>
+            <Item>TGRP</Item>
+            <Item>FPP</Item>
+            <Item>RCNT</Item>
+            <Item>SCNL</Item>
+            <Item>MPL</Item>
+            <Item>BT</Item>
+            <Item>USER</Item>
+            <Item>PAGE</Item>
+            <Item>LOC</Item>
+            <Item>KEY</Item>
+            <Item>INFO</Item>
+            <Item>CLCK</Item>
+            <Item>CALL</Item>
+            <Item>BATT</Item>
+            <Item>WIFI</Item>
+            <Item>PRFL</Item>
+            <Item>MYID</Item>
+            <Item>REKY</Item>
+            <Item>QCII</Item>
+            <Item>DYID</Item>
+          </Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="MPL Configuration" Id="2078">
+      <Node Name="MPL Configuration" ReferenceKey="MPL Configuration">
+        <Section Name="General" id="10194">
+          <Field Name="MPL Select Mode">Dynamic</Field>
+          <Field Name="Preset MPL Entry">100.0</Field>
+        </Section>
+        <Section Name="MPL List" id="10192" Embedded="True">
+          <EmbeddedRecset Name="MPL List" Id="0">
+            <EmbeddedNode Name="MPL List" ReferenceKey="100.0">
+              <EmbeddedSection Name="MPL List" id="10193">
+                <Field Name="Rx / TA Squelch Type">PL</Field>
+                <Field Name="Tx Squelch Type">PL</Field>
+                <Field Name="Direct Squelch Type">Disabled</Field>
+                <Field Name="Rx / TA PL Freq">77.0</Field>
+                <Field Name="Rx / TA PL Code">XB</Field>
+                <Field Name="Tx PL Freq">77.0</Field>
+                <Field Name="Tx PL Code">XB</Field>
+                <Field Name="Direct PL Freq">67.0</Field>
+                <Field Name="Direct PL Code">XZ</Field>
+                <Field Name="Rx / TA DPL Code">023</Field>
+                <Field Name="MPL Alias">100.0</Field>
+                <Field Name="Direct DPL Code">023</Field>
+                <Field Name="Direct DPL Invert">Disabled</Field>
+                <Field Name="Tx DPL Code">023</Field>
+                <Field Name="Tx DPL Invert">Disabled</Field>
+                <Field Name="Rx / TA DPL Invert">Disabled</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Personnel Accountability" Id="4176">
+      <Node Name="Personnel Accountability" ReferenceKey="PerAcc List 1">
+        <Section Name="General" id="10813" Embedded="True">
+          <EmbeddedRecset Name="Personnel Accountability List" Id="0" />
+          <Field Name="Personnel Accountability List Name">PerAcc List 1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Phone Hot List" Id="2220">
+      <Node Name="Phone Hot List" ReferenceKey="Phone Hot List">
+        <Section Name="Phone Hot List" id="10427" Embedded="True">
+          <EmbeddedRecset Name="Phone Hot List" Id="2221">
+            <EmbeddedNode Name="Phone Hot List" ReferenceKey="Phone Hot List">
+              <EmbeddedSection Name="Phone Hot List" id="10428">
+                <Field Name="Contact">&lt;Unassigned&gt;</Field>
+                <Field Name="Call ID">&lt;Unassigned&gt;</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Phone Wide" Id="2000">
+      <Node Name="Phone Wide" ReferenceKey="Phone Wide">
+        <Section Name="General" id="10004">
+          <Field Name="ASTRO 25 Phone Overdial Type">Buffered</Field>
+          <Field Name="Display Format">USA</Field>
+          <Field Name="Manual Access Live Dialing">True</Field>
+          <Field Name="Phone Dialing">Delayed Buffered</Field>
+        </Section>
+        <Section Name="DTMF Timing" id="10002" Embedded="True">
+          <EmbeddedRecset Name="DTMF Timing" Id="0">
+            <EmbeddedNode Name="DTMF Timing" ReferenceKey="Timing 1">
+              <EmbeddedSection Name="DTMF Timing" id="10003">
+                <Field Name="Digit Duration (ms)">125</Field>
+                <Field Name="Initial Delay (ms)">1500</Field>
+                <Field Name="Interdigit Delay (ms)">75</Field>
+                <Field Name="DTMF Timing">Timing 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="DTMF Timing" ReferenceKey="Timing 2">
+              <EmbeddedSection Name="DTMF Timing" id="10003">
+                <Field Name="Digit Duration (ms)">125</Field>
+                <Field Name="Initial Delay (ms)">1500</Field>
+                <Field Name="Interdigit Delay (ms)">75</Field>
+                <Field Name="DTMF Timing">Timing 2</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="DTMF Timing" ReferenceKey="Timing 3">
+              <EmbeddedSection Name="DTMF Timing" id="10003">
+                <Field Name="Digit Duration (ms)">125</Field>
+                <Field Name="Initial Delay (ms)">1500</Field>
+                <Field Name="Interdigit Delay (ms)">75</Field>
+                <Field Name="DTMF Timing">Timing 3</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="DTMF Timing" ReferenceKey="Timing 4">
+              <EmbeddedSection Name="DTMF Timing" id="10003">
+                <Field Name="Digit Duration (ms)">125</Field>
+                <Field Name="Initial Delay (ms)">1500</Field>
+                <Field Name="Interdigit Delay (ms)">75</Field>
+                <Field Name="DTMF Timing">Timing 4</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="DTMF Digit Hangtime (ms)">1000</Field>
+          <Field Name="DTMF Pause Time (ms)">1000</Field>
+        </Section>
+        <Section Name="DTMF Codes" id="10000" Embedded="True">
+          <EmbeddedRecset Name="DTMF Codes" Id="0">
+            <EmbeddedNode Name="DTMF Codes" ReferenceKey="Code 1">
+              <EmbeddedSection Name="DTMF Codes" id="10001">
+                <Field Name="Access">*1</Field>
+                <Field Name="Deaccess">*1</Field>
+                <Field Name="DTMF Codes">Code 1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Radio Information" Id="2049">
+      <Node Name="Radio Information" ReferenceKey="Radio Information">
+        <Section Name="General" id="10108">
+          <Field Name="Codeplug Alias">New codeplug</Field>
+          <Field Name="Display Codeplug Alias">New codeplug</Field>
+          <Field Name="Codeplug Name">New codeplug</Field>
+        </Section>
+        <Section Name="Tracking" id="10109" />
+        <Section Name="FLASHport" id="10111" />
+        <Section Name="Advanced System Key Info" id="10112" Embedded="True">
+          <EmbeddedRecset Name="Programming History" Id="0">
+            <EmbeddedNode Name="Programming History" ReferenceKey="Programming History">
+              <EmbeddedSection Name="Programming History" id="10113" />
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Frequency Ranges" id="10110">
+          <Field Name="Codeplug Frequencies\Allow Invalid Frequencies">False</Field>
+        </Section>
+        <Section Name="Option/Expansion Board" id="10631" />
+      </Node>
+    </Recset>
+    <Recset Name="Radio Noise Reduction Profile" Id="2086">
+      <Node Name="Radio Noise Reduction Profile" ReferenceKey="Radio NR 1">
+        <Section Name="General" id="10202">
+          <Field Name="DWF\MIN GAIN">8231</Field>
+          <Field Name="DWF\EXPANSION DEGREE">0</Field>
+          <Field Name="DINC ABF SS">819</Field>
+          <Field Name="HOTBEAM DET THRESH DBQ8">768</Field>
+          <Field Name="Status\VAD DET THRESH DBQ8">1536</Field>
+          <Field Name="Status\VAD DET COUNT">9</Field>
+          <Field Name="Bad Mic\INACTIVE THRESH DBQ8">6144</Field>
+          <Field Name="Bad Mic\SDIFF THRESH DBQ8">12800</Field>
+          <Field Name="Bad Mic\NDIFF THRESH DBQ8">2304</Field>
+          <Field Name="Bad Mic\R THRESH DBQ8">62976</Field>
+          <Field Name="E Wind\NBANDS">3</Field>
+          <Field Name="E Wind\MAXS VECTOR">13552A625CEB7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF</Field>
+          <Field Name="Radio Noise Reduction Profile Name">Radio NR 1</Field>
+          <Field Name="DINC OUTPUT EQ VECTOR">7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF7FFF</Field>
+          <Field Name="DINC EP VECTOR">0200120000640000050000020000000000000000000000000000000000000000</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO AUTO NOISE BOUNDS DBQ8">BA00EC00</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO AUTO MIN GAIN VECTOR">287A040C</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO AUTO RELAXATION BOUNDS">000A</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO PASS FILTER START">1750</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO SAM MIX MODE">0</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO SAM CUTOVER FREQUENCY">1000</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO HOT BEAM MIX RATE">25</Field>
+          <Field Name="Adaptive Noise Suppression\RADIO HOTBEAM MAX ATTENUATION DBQ8">6144</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Repeater ID List" Id="2034">
+      <Node Name="Repeater ID List" ReferenceKey="Repeater ID List">
+        <Section Name="MDC Repeater ID List" id="10077" Embedded="True">
+          <EmbeddedRecset Name="MDC Repeater ID Table" Id="0">
+            <EmbeddedNode Name="MDC Repeater ID Table" ReferenceKey="1">
+              <EmbeddedSection Name="MDC Repeater ID Table" id="10078">
+                <Field Name="Repeater ID">1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Secure Wide" Id="2021">
+      <Node Name="Secure Wide" ReferenceKey="Secure Wide">
+        <Section Name="General" id="10043">
+          <Field Name="Secure Operation">Hardware</Field>
+          <Field Name="OTAR Operation">Disabled</Field>
+          <Field Name="Key List Management\KVL - FIPS Level 3 Approved Mode">False</Field>
+          <Field Name="Key List Management\OTAR Generate Key-Loss-Key">True</Field>
+          <Field Name="Keyset\Erase Previous On User Change">False</Field>
+          <Field Name="Keyset\User Selectable">True</Field>
+          <Field Name="Enhanced SW Key Erase on Radio Inhibit">False</Field>
+          <Field Name="Key List Management\Infinite UKEK Retention">False</Field>
+          <Field Name="Secure Algorithms\Advanced Digital Privacy (ADP)">True</Field>
+          <Field Name="Keyloading Source">KVL</Field>
+        </Section>
+        <Section Name="ASTRO OTAR" id="10042">
+          <Field Name="Individual ASTRO OTAR Radio ID">1</Field>
+          <Field Name="Radio Inhibit via ASTRO OTAR">False</Field>
+        </Section>
+        <Section Name="MDC OTAR" id="10045">
+          <Field Name="OTAR Acknowledgements\Enable">True</Field>
+          <Field Name="Erase Previous Index on Index Change">False</Field>
+          <Field Name="KMC ID">1</Field>
+          <Field Name="Rekey Request\Status Alert Tone">True</Field>
+          <Field Name="MDC OTAR System">&lt;None&gt;</Field>
+          <Field Name="Radio Inhibit via MDC OTAR">True</Field>
+          <Field Name="OTAR Acknowledgements\Encrypted Only">False</Field>
+          <Field Name="Rekey Request\Mode">Disabled</Field>
+          <Field Name="OTAR Acknowledgements\Power-Up">Disabled</Field>
+        </Section>
+        <Section Name="Features" id="10046">
+          <Field Name="Ignore Secure/Clear Switch When Strapped">True</Field>
+          <Field Name="Periodic Keyfail Alert Tone">False</Field>
+          <Field Name="Proper Code Enhancer">True</Field>
+          <Field Name="Clear Alert Tones">Tx Only</Field>
+          <Field Name="Infinite Key Retention">True</Field>
+          <Field Name="Non-XL Scan Unsquelch Duration (ms)">275</Field>
+          <Field Name="XL Scan Unsquelch Duration (ms)">875</Field>
+          <Field Name="Disable Hard Key Zeroize">False</Field>
+        </Section>
+        <Section Name="Multikey" id="10044">
+          <Field Name="PID Key Management for ASN Mode">False</Field>
+          <Field Name="Display On PTT">Key Name</Field>
+          <Field Name="Display On Secure Switch Select">Key Name</Field>
+          <Field Name="Key ID\Tx Hang Time (ms)">3000</Field>
+          <Field Name="Display On Mode Change">Key Name</Field>
+          <Field Name="Key ID\Rx Hang Time (ms)">3000</Field>
+          <Field Name="Keyset\Erase Previous On User Change">False</Field>
+        </Section>
+        <Section Name="Encryption Key List" id="10040" Embedded="True">
+          <EmbeddedRecset Name="Encryption Key List" Id="0">
+            <EmbeddedNode Name="Encryption Key List" ReferenceKey="Key 1">
+              <EmbeddedSection Name="Encryption Key List" id="10041">
+                <Field Name="Key Name">Key 1</Field>
+                <Field Name="Algorithm">N/A</Field>
+                <Field Name="Selectable ADP Key ID" />
+                <Field Name="CKR #">1</Field>
+                <Field Name="Selectable ADP Key Data" />
+                <Field Name="Indexed">False</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Site Selectable Alert List" Id="4145">
+      <Node Name="Site Selectable Alert List" ReferenceKey="SSA List 1">
+        <Section Name="General" id="10765" Embedded="True">
+          <EmbeddedRecset Name="Site Selectable Alert Table" Id="0">
+            <EmbeddedNode Name="Site Selectable Alert Table" ReferenceKey="Alert 1">
+              <EmbeddedSection Name="Site Selectable Alert Table" id="10766">
+                <Field Name="Alert Alias">Alert 1</Field>
+                <Field Name="Alert Audio File">&lt;None&gt;</Field>
+                <Field Name="Alert Period (sec)">15</Field>
+                <Field Name="Subscriber Encodable">False</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="Site Selectable Alert List Name">SSA List 1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Smart Key Fob Buttons" Id="4130">
+      <Node Name="Smart Key Fob Buttons" ReferenceKey="Smart Key Fob Buttons">
+        <Section Name="General" id="10747" Embedded="True">
+          <EmbeddedRecset Name="Smart Key Fob Button Table" Id="0">
+            <EmbeddedNode Name="Smart Key Fob Button Table" ReferenceKey="FobButton 1">
+              <EmbeddedSection Name="Smart Key Fob Button Table" id="10748">
+                <Field Name="Conventional Feature">Volume Up</Field>
+                <Field Name="Trunking Feature">Volume Up</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Smart Key Fob Button Table" ReferenceKey="FobButton 2">
+              <EmbeddedSection Name="Smart Key Fob Button Table" id="10748">
+                <Field Name="Conventional Feature">Volume Down</Field>
+                <Field Name="Trunking Feature">Volume Down</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Smart Key Fob Button Table" ReferenceKey="FobButton 3">
+              <EmbeddedSection Name="Smart Key Fob Button Table" id="10748">
+                <Field Name="Conventional Feature">Channel Up</Field>
+                <Field Name="Trunking Feature">Channel Up</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Smart Key Fob Button Table" ReferenceKey="FobButton 4">
+              <EmbeddedSection Name="Smart Key Fob Button Table" id="10748">
+                <Field Name="Conventional Feature">Channel Down</Field>
+                <Field Name="Trunking Feature">Channel Down</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Smart Key Fob Button Table" ReferenceKey="FobButton 5">
+              <EmbeddedSection Name="Smart Key Fob Button Table" id="10748">
+                <Field Name="Conventional Feature">Channel Announcement</Field>
+                <Field Name="Trunking Feature">Unprogrammed</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+            <EmbeddedNode Name="Smart Key Fob Button Table" ReferenceKey="FobButton 6">
+              <EmbeddedSection Name="Smart Key Fob Button Table" id="10748">
+                <Field Name="Conventional Feature">Emergency</Field>
+                <Field Name="Trunking Feature">Unprogrammed</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Switches" Id="2038">
+      <Node Name="Switches" ReferenceKey="Switches">
+        <Section Name="General" id="10081" Embedded="True">
+          <EmbeddedRecset Name="Rotary Control" Id="0">
+            <EmbeddedNode Name="Rotary Control" ReferenceKey="Rotary Con 1">
+              <EmbeddedSection Name="Rotary Control" id="10082">
+                <Field Name="Feature">Channel/Sub Select</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Conventional Switches" id="10087">
+          <Field Name="Concentric Switch\Position A">Secure Tx Select</Field>
+          <Field Name="Concentric Switch\Position B">Clear Tx Select</Field>
+          <Field Name="Toggle Switch\Position A">Unprogrammed</Field>
+          <Field Name="Toggle Switch\Position B">TalkAround/Direct</Field>
+          <Field Name="Toggle Switch\Position C">Tx Low Power</Field>
+        </Section>
+        <Section Name="Trunking Switches" id="10088">
+          <Field Name="Concentric Switch\Position A">Secure Tx Select</Field>
+          <Field Name="Concentric Switch\Position B">Clear Tx Select</Field>
+          <Field Name="Toggle Switch\Position A">Blank</Field>
+          <Field Name="Toggle Switch\Position B">Keypad/Controls Lock</Field>
+          <Field Name="Toggle Switch\Position C">Tx Low Power</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Trunking Emergency Profiles" Id="2076">
+      <Node Name="Trunking Emergency Profiles" ReferenceKey="Profile 1">
+        <Section Name="General" id="10186">
+          <Field Name="Emergency Talkback">Tactical</Field>
+          <Field Name="Revert PTT ID">False</Field>
+          <Field Name="Emergency Operation">Alarm Only</Field>
+          <Field Name="Console Ack Required">False</Field>
+          <Field Name="Trunking Emergency Profiles">Profile 1</Field>
+          <Field Name="Emergency Exit on Channel Change">False</Field>
+          <Field Name="Retry Counter">1</Field>
+          <Field Name="Auto Transmit\Emergency Auto Transmit Mode">Disabled</Field>
+          <Field Name="Auto Transmit\Silent Audio Tx Period (sec)">1</Field>
+          <Field Name="Auto Transmit\Hot Mic Tx Period (sec)">10</Field>
+          <Field Name="Fall Alert Enable">True</Field>
+          <Field Name="Emergency Find Me\Transmit Enable">False</Field>
+          <Field Name="Emergency Find Me\Receive Enable">False</Field>
+          <Field Name="Remote Activation of Emergency">Disable</Field>
+          <Field Name="Emergency Alarm Rx Indicator Type">No Indication</Field>
+          <Field Name="Disable Emergency Call Indications">False</Field>
+          <Field Name="Silent Alarm">False</Field>
+          <Field Name="Emergency Call Receive">False</Field>
+          <Field Name="Unmute Option">False</Field>
+          <Field Name="Emergency Activation Display Control">Follow Silent Emergency Config</Field>
+          <Field Name="Emergency Rx Display Control">All Displays</Field>
+          <Field Name="Emergency UI Rx Override">False</Field>
+        </Section>
+        <Section Name="Emergency Tone List" id="10775" Embedded="True">
+          <EmbeddedRecset Name="Emergency Tone Table" Id="0">
+            <EmbeddedNode Name="Emergency Tone Table" ReferenceKey="Emergency Tone Table">
+              <EmbeddedSection Name="Emergency Tone Table" id="10776">
+                <Field Name="Trigger">Fall-Alert</Field>
+                <Field Name="Tone">Legacy Emergency Tone</Field>
+                <Field Name="Tone Minimum Volume">255</Field>
+                <Field Name="Tone Period (sec)">Once</Field>
+                <Field Name="Audio Routing">Normal Audio Routing</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Emergency Compatibility Options" id="10845">
+          <Field Name="Emergency Exit Control">Subscriber Only</Field>
+          <Field Name="Emergency Hot Mic Restart">False</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Trunking Wide" Id="2027">
+      <Node Name="Trunking Wide" ReferenceKey="Trunking Wide">
+        <Section Name="General" id="10062">
+          <Field Name="Phone Auto Dial Holdoff (ms)">2000</Field>
+          <Field Name="Emergency Blocked In Failsoft">False</Field>
+          <Field Name="Individual Call Max Target Ring Time (sec)">61</Field>
+          <Field Name="Private Call Max Initial Ring (sec)">30</Field>
+          <Field Name="AFC Disable">False</Field>
+          <Field Name="Bypass Quick Key Voice Channel Access">*1</Field>
+        </Section>
+        <Section Name="Filter Constants" id="10063">
+          <Field Name="SMARTZone Filter Constants\Filter Constant K1">8</Field>
+          <Field Name="SMARTZone Filter Constants\Filter Constant K2">7</Field>
+          <Field Name="SMARTZone Filter Constants\Filter Constant K3">7</Field>
+          <Field Name="SMARTZone Threshold Constants\Filter Threshold Constant T1">20</Field>
+          <Field Name="SMARTZone Threshold Constants\Filter Threshold Constant T2">26</Field>
+          <Field Name="SMARTZone Threshold Constants\Filter Threshold Constant T3">32</Field>
+        </Section>
+        <Section Name="RSSI Thresholds" id="10061">
+          <Field Name="Desense Timer (sec)">10</Field>
+          <Field Name="SMARTZone RSSI Thresholds\RSSI Good Threshold">64</Field>
+          <Field Name="RSSI OSP Counter">102</Field>
+          <Field Name="RSSI OSW Counter">80</Field>
+          <Field Name="SMARTZone RSSI Thresholds\RSSI Acceptable Threshold">52</Field>
+          <Field Name="SMARTZone RSSI Thresholds\RSSI Excellent Threshold">77</Field>
+          <Field Name="SMARTZone RSSI Thresholds\RSSI Very Good Threshold">70</Field>
+          <Field Name="SMARTZone RSSI Thresholds\Strong Signal Roaming">False</Field>
+          <Field Name="SmartConnect RSSI Thresholds\Leave LMR RSSI Threshold">52</Field>
+          <Field Name="SmartConnect RSSI Thresholds\Return To LMR RSSI Threshold">65</Field>
+        </Section>
+        <Section Name="CAI Data" id="10064">
+          <Field Name="Frame Sync Seek Period (ms)">750</Field>
+          <Field Name="Tx Long Random Range (ms)">2000</Field>
+          <Field Name="Tx Resp Random Range (ms)">1000</Field>
+          <Field Name="Tx Short Random Range (ms)">50</Field>
+          <Field Name="CAI Data\Max Tx Attempts">4</Field>
+          <Field Name="CAI Data\Min Response Timer (ms)">700</Field>
+          <Field Name="CAI Data\Response Timer (ms)">3300</Field>
+          <Field Name="Tx Limited Patience (sec)">Infinite</Field>
+        </Section>
+        <Section Name="Advanced" id="10059">
+          <Field Name="SMARTZone\Failsoft Inactivity (sec)">120</Field>
+          <Field Name="SMARTZone\Full Spectrum Control Channel Scan Timer (sec)">10</Field>
+          <Field Name="SMARTZone\Holdoff Delay (sec)">10</Field>
+          <Field Name="SMARTZone\Internal Radio Holdoff (min)">10</Field>
+          <Field Name="SMARTZone\Affiliation Hold Off (sec)">255</Field>
+          <Field Name="SMARTZone\Full Spectrum Control Channel Scan">False</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Type II Trunking Hot List" Id="2214">
+      <Node Name="Type II Trunking Hot List" ReferenceKey="List 1">
+        <Section Name="Type II Trunking Hot List" id="10421" Embedded="True">
+          <EmbeddedRecset Name="Type II Trunking Hot List" Id="2215">
+            <EmbeddedNode Name="Type II Trunking Hot List" ReferenceKey="Type II Trunking Hot List">
+              <EmbeddedSection Name="Type II Trunking Hot List" id="10422">
+                <Field Name="Contact">&lt;Unassigned&gt;</Field>
+                <Field Name="Call ID">&lt;Unassigned&gt;</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+          <Field Name="Hot List Alias">List 1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Unified Call List" Id="2200">
+      <Node Name="Contacts" ReferenceKey="Contact 1">
+        <Section Name="General" id="10400">
+          <Field Name="Contact Name">Contact 1</Field>
+        </Section>
+        <Section Name="ASTRO 25 Trunking ID" id="10401" Embedded="True">
+          <EmbeddedRecset Name="ASTRO 25 Trunking ID List" Id="2201" />
+        </Section>
+        <Section Name="Type II Trunking ID" id="10411" Embedded="True">
+          <EmbeddedRecset Name="Type II Trunking ID List" Id="2206" />
+        </Section>
+        <Section Name="ASTRO Conventional ID" id="10403" Embedded="True">
+          <EmbeddedRecset Name="Astro Conventional ID List" Id="2202">
+            <EmbeddedNode Name="Astro Conventional ID" ReferenceKey="1-1-Individual">
+              <EmbeddedSection Name="Astro Conventional IDs" id="10404">
+                <Field Name="System Name">&lt;Unassigned&gt;</Field>
+                <Field Name="Custom Group Number">1</Field>
+                <Field Name="Individual ID">1</Field>
+                <Field Name="Call Type">Individual</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="MDC Conventional ID" id="10405" Embedded="True">
+          <EmbeddedRecset Name="MDC Conventional ID List" Id="2203">
+            <EmbeddedNode Name="MDC Conventional ID" ReferenceKey="1-1">
+              <EmbeddedSection Name="MDC Conventional IDs" id="10406">
+                <Field Name="System Name">&lt;Unassigned&gt;</Field>
+                <Field Name="Custom Group Number">1</Field>
+                <Field Name="Primary ID">1</Field>
+              </EmbeddedSection>
+            </EmbeddedNode>
+          </EmbeddedRecset>
+        </Section>
+        <Section Name="Phone Number" id="10413" Embedded="True">
+          <EmbeddedRecset Name="Phone Number List" Id="2207" />
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Voice Announcement List" Id="2300">
+      <Node Name="Voice Announcement List" ReferenceKey="voice1">
+        <Section Name="General" id="10500">
+          <Field Name="Voice Data" />
+          <Field Name="Voice Hashcode">0</Field>
+          <Field Name="Encode Type">AMR</Field>
+          <Field Name="Voice Filename">voice1</Field>
+        </Section>
+      </Node>
+    </Recset>
+    <Recset Name="Voice Announcement Wide" Id="2301">
+      <Node Name="Voice Announcement Wide" ReferenceKey="Voice Announcement Wide">
+        <Section Name="General" id="10501">
+          <Field Name="Site Selectable Alert Allowed in Out of Range">False</Field>
+          <Field Name="Voice Announcement Priority">Low</Field>
+          <Field Name="Scan On">&lt;None&gt;</Field>
+          <Field Name="Scan Off">&lt;None&gt;</Field>
+          <Field Name="Monitor On">&lt;None&gt;</Field>
+          <Field Name="Monitor Off">&lt;None&gt;</Field>
+          <Field Name="Direct Mode On">&lt;None&gt;</Field>
+          <Field Name="Direct Mode Off">&lt;None&gt;</Field>
+          <Field Name="Tx Inhibit On">&lt;None&gt;</Field>
+          <Field Name="Tx Inhibit Off">&lt;None&gt;</Field>
+          <Field Name="In-Call User Alert On">&lt;None&gt;</Field>
+          <Field Name="In-Call User Alert Off">&lt;None&gt;</Field>
+          <Field Name="Emergency On">&lt;None&gt;</Field>
+          <Field Name="Secure Tx Select On">&lt;None&gt;</Field>
+          <Field Name="Secure Tx Select Off">&lt;None&gt;</Field>
+          <Field Name="Keypad / Controls Lock On">&lt;None&gt;</Field>
+          <Field Name="Keypad / Controls Lock Off">&lt;None&gt;</Field>
+          <Field Name="Wrong Battery">&lt;None&gt;</Field>
+          <Field Name="Suppress Replay">True</Field>
+          <Field Name="Channel Fallback On">&lt;None&gt;</Field>
+          <Field Name="Channel Fallback Off">&lt;None&gt;</Field>
+          <Field Name="Maximum Replay Attempts">Infinite</Field>
+        </Section>
+      </Node>
+    </Recset>
+  </Root>
+</import_export_doc>

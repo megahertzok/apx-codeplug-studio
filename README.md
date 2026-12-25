@@ -10,6 +10,9 @@ Independent project. Not made, approved or supported by Motorola Solutions. Work
 
 - **Your export is the baseline.** Every edit is tracked against it, with full undo.
 - **Editor** for every record type in the file. Fields CPS would grey out are greyed out, with the reason.
+- **Radio settings:** radio wide, ergonomics and buttons, display and menus, audio, emergency, secure, data and Wi-Fi, phone and contacts, signaling. Choices and limits come from CPS help. Wording that has not been seen in a real export is marked.
+- **Find a setting** searches every field in the file by name or by what it does.
+- **Your radios:** if you agree, the browser keeps the codeplugs you open, named from the codeplug alias, with your edits. You can rename or forget them. Nothing is saved until you say yes.
 - **Tables** with fill down, fill up, series, find and replace, drag to fill, and copy and paste with Excel.
 - **Zones:** *Fill sequence* continues down a personality's own list. Drag channels to reorder them, onto another zone, or in from a personality. Scan lists, geofences and buttons keep pointing at the right channel.
 - **Build from RadioReference:** drop in a state's CSV. The app works out the state, and you choose counties on a map, categories and departments. It makes a zone, personalities, a scan list, a geofence and a zone change action for each county. Works on a new codeplug or the open one. Radio models, bands and options come from FLASHlab's table.
@@ -32,7 +35,9 @@ CPS overwrites a record when its name matches and adds one when it does not. A z
 
 CPS refuses an XML import while any zone has Clone Enable on.
 
-## Motorola help beside each field
+## About the help text
+
+Descriptions, choices and limits are based on the help file from **CPS version 40**. Features added after that version may be missing or not work here. Credit for the help content goes to Motorola Solutions. The short descriptions are rewritten in this project's own words, so check CPS when it matters.
 
 If you have the CPS help folder, choose its `index.html` on the Overview page. It is kept in your browser. This repository contains none of Motorola's help text.
 
