@@ -12,6 +12,8 @@ Independent project. Not made, approved or supported by Motorola Solutions. Work
 - **Editor** for every record type in the file. Fields CPS would grey out are greyed out, with the reason.
 - **Tables** with fill down, fill up, series, find and replace, drag to fill, and copy and paste with Excel.
 - **Zones:** *Fill sequence* continues down a personality's own list. Drag channels to reorder them, onto another zone, or in from a personality. Scan lists, geofences and buttons keep pointing at the right channel.
+- **Build from RadioReference:** drop in a state's CSV. The app works out the state, and you choose counties on a map, categories and departments. It makes a zone, personalities, a scan list, a geofence and a zone change action for each county. Works on a new codeplug or the open one. Radio models, bands and options come from FLASHlab's table.
+- **Descriptions on hover** for every setting, option and section. They are short summaries written for this project. If you load your own CPS help file, its text shows too.
 - **RadioReference** CSV import for conventional frequencies, talkgroups and trunked sites, any state.
 - **Packs:** NIFOG interoperability channels and NOAA weather radio, fitted to the radio's bands.
 - **Geofence builder:** county borders for every state, drawing, shared border editing, merging, KML and KMZ, and a test drive.
